@@ -1,0 +1,24 @@
+# Visual Studio build artifacts
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+ipch/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.lastbuildstate
+
+# CMake build directories
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
